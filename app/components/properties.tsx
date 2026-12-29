@@ -4,6 +4,8 @@ import { Swiper, SwiperSlide } from "swiper/react";
 
 import { heroSwiper3Config } from "../js/swiper";
 
+import type { SwiperOptions } from "swiper/types";
+
 import "swiper/css";
 import "swiper/css/pagination";
 import "swiper/css/navigation";
@@ -23,10 +25,10 @@ export default function Properties() {
          <p className="gold-text">India’s Leading Banks & NBFCs on a single platform.</p>
       </div>
 
-       <Swiper
-        className="swiper-about-us-two"
-        {...heroSwiper3Config}
-      >
+      <Swiper
+  className="swiper-about-us-two"
+  {...(heroSwiper3Config as SwiperOptions)}
+>
         <SwiperSlide className="swiper-slide">
           <div className="swiper-card">
             <img src="\assets\images\federal-bank.jpg" alt="Business Loan" />

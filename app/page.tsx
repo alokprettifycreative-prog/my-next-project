@@ -1,4 +1,5 @@
 import "../styles/home.sass";
+import { Suspense } from "react";
 
 
 import Header from "./components/header";
@@ -15,7 +16,9 @@ export default function Home() {
 
       <Header />
 
-      <Hero />
+      <Suspense fallback={<div style={{ minHeight: "100vh" }} />}>
+  <Hero />
+</Suspense>npm run build
 
       <About />
 
