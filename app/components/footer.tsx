@@ -52,8 +52,8 @@ export default function Footer() {
           </ul>
 
           <div className="button-footer">
-            <button className="equire-now-btn">Enquire-now</button>
-            <button className="whatsapp-btn">Whatsapp</button>
+            <button className="equire-now-btn" data-center-one>Enquire-now</button>
+            <button className="whatsapp-btn" data-center-two>Whatsapp</button>
 
           </div>
 

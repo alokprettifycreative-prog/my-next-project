@@ -1,5 +1,8 @@
 
+"use client";
 
+import { useEffect } from "react";
+import { initForms } from "../js/main";
 
 export default function ContactForms() {
   return (
