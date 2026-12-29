@@ -1,13 +1,16 @@
 import sharp from "sharp";
 import { readdir } from "node:fs/promises";
+import { existsSync } from "node:fs";
 import path from "node:path";
 
-for (const dir of ["public/assets/images", "public/assets/icon"]) {
-  for (const file of await readdir(dir)) {
-    if (!/\.png$/i.test(file)) continue;
-    const input = path.join(dir, file);
-    const output = input.replace(/\.png$/i, ".webp");
-    await sharp(input).webp({ quality: 80 }).toFile(output);
-    console.log("Created", output);
+for (const file of await readdir("public", { recursive: true })) {
+  if (!/\.(png|jpe?g)$/i.test(file)) continue;
+  const input = path.join("public", file);
+  const output = input.replace(/\.(png|jpe?g)$/i, ".webp");
+  if (existsSync(output)) {
+    console.log("Skipped (already exists):", input);
+    continue;
   }
+  await sharp(input).webp({ quality: 80 }).toFile(output);
+  console.log("Created", output);
 }
