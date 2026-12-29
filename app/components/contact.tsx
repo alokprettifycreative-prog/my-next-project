@@ -28,7 +28,7 @@ export default function Contact() {
         <SwiperSlide>
           <div className="swiper-card">
             <div className="icon">
-              <img src="\assets\icon\collateralised-lending-icon.png" alt="" />
+              <img src="/>assets/icon/collateralised-lending-icon.png" alt=""  loading="lazy"/>
 
             </div>
             <div className="bottom-text">
@@ -45,7 +45,7 @@ export default function Contact() {
         <SwiperSlide>
           <div className="swiper-card">
             <div className="icon">
-              <img src="\assets\icon\corporate-lending-icon.png" alt="" />
+              <img src="/assets/icon/corporate-lending-icon.png" alt=""  loading="lazy"/>
 
             </div>
             <div className="bottom-text">
@@ -62,7 +62,7 @@ export default function Contact() {
           <SwiperSlide>
           <div className="swiper-card">
             <div className="icon">
-              <img src="\assets\icon\msme-icon.png" alt="" />
+              <img src="/assets/icon/msme-icon.png" alt="" loading="lazy" />
 
             </div>
             <div className="bottom-text">
@@ -79,7 +79,7 @@ export default function Contact() {
           <SwiperSlide>
           <div className="swiper-card">
             <div className="icon">
-              <img src="\assets\icon\real-estate-lending-icon.png" alt="" />
+              <img src="/assets/icon/real-estate-lending-icon.png" alt=""  loading="lazy" />
 
             </div>
             <div className="bottom-text">
@@ -96,7 +96,7 @@ export default function Contact() {
           <SwiperSlide>
           <div className="swiper-card">
             <div className="icon">
-              <img src="\assets\icon\working-capital-icon.png" alt="" />
+              <img src="/assets/icon/working-capital-icon.png" alt="" loading="lazy"  />
 
             </div>
             <div className="bottom-text">

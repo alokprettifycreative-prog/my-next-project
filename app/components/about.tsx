@@ -20,7 +20,7 @@ export default function About() {
       >
         <SwiperSlide>
           <div className="swiper-card">
-            <img src="/assets/images/businss-loan-banner (1).jpg" alt="Business Loan" />
+            <img src="/assets/images/businss-loan-banner (1).jpg" alt="Business Loan" loading="lazy" />
 
             
           </div>
@@ -28,7 +28,7 @@ export default function About() {
 
         <SwiperSlide>
           <div className="swiper-card">
-            <img src="/assets/images/home-loan.jpg" alt="Personal Loan" />
+            <img src="/assets/images/home-loan.jpg" alt="Personal Loan" loading="lazy" />
 
           
           </div>

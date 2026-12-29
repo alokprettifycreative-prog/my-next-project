@@ -31,7 +31,7 @@ export default function Properties() {
 >
         <SwiperSlide className="swiper-slide">
           <div className="swiper-card">
-            <img src="\assets\images\federal-bank.jpg" alt="Business Loan" />
+            <img src="/assets/images/federal-bank.jpg" alt="Business Loan" loading="lazy"/>
 
             
           </div>
@@ -39,7 +39,7 @@ export default function Properties() {
 
          <SwiperSlide className="swiper-slide">
           <div className="swiper-card">
-            <img src="\assets\images\federal-bank.jpg" alt="Business Loan" />
+            <img src="/assets/images/federal-bank.jpg" alt="Business Loan" loading="lazy"/>
 
             
           </div>
@@ -47,7 +47,7 @@ export default function Properties() {
 
          <SwiperSlide className="swiper-slide">
           <div className="swiper-card">
-            <img src="\assets\images\federal-bank.jpg" alt="Business Loan" />
+            <img src="/assets/images/federal-bank.jpg" alt="Business Loan" loading="lazy"/>
 
             
           </div>
@@ -55,7 +55,7 @@ export default function Properties() {
 
          <SwiperSlide className="swiper-slide">
           <div className="swiper-card">
-            <img src="\assets\images\federal-bank.jpg" alt="Business Loan" />
+            <img src="/assets/images/federal-bank.jpg" alt="Business Loan" />
 
             
           </div>
@@ -63,7 +63,7 @@ export default function Properties() {
 
          <SwiperSlide className="swiper-slide">
           <div className="swiper-card">
-            <img src="\assets\images\federal-bank.jpg" alt="Business Loan" />
+            <img src="/assets/images/federal-bank.jpg" alt="Business Loan" loading="lazy" />
 
             
           </div>
@@ -71,7 +71,7 @@ export default function Properties() {
 
          <SwiperSlide className="swiper-slide">
           <div className="swiper-card">
-            <img src="\assets\images\federal-bank.jpg" alt="Business Loan" />
+            <img src="/assets/images/federal-bank.jpg" alt="Business Loan" loading="lazy" />
 
             
           </div>
@@ -79,7 +79,7 @@ export default function Properties() {
 
          <SwiperSlide className="swiper-slide">
           <div className="swiper-card">
-            <img src="\assets\images\federal-bank.jpg" alt="Business Loan" />
+            <img src="/assets/images/federal-bank.jpg" alt="Business Loan" loading="lazy" />
 
             
           </div>

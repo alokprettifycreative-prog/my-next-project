@@ -4,7 +4,7 @@ export default function Header() {
       <nav className="header-inner">
 
       <a href="/" className="logo">
-  <img src="/assets/images/logo.svg" alt="LuxeState Logo" />
+  <img src="/assets/images/logo.svg" alt="LuxeState Logo" loading="lazy" />
 </a>
 
         <ul className="nav-links">

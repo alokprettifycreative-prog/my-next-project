@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="container">
         <div className="grid">
           <div className="box">
-            <img src="\assets\images\logo-white.svg" alt="" />
+            <img src="/assets/images/logo-white.svg" alt=""  loading="lazy"/>
 
             <p>At Rise Capital Advisory, we believe getting a loan should be straightforward and stress-free. We understand your requirements, connect you with suitable lending partners, and guide you through every stage with clarity, transparency, and personalised support.</p>
 
