@@ -4,18 +4,15 @@ export function initForms() {
 
   const boxTrigger = document.querySelectorAll("[data-center-one]");
   const underlineTrigger = document.querySelectorAll("[data-center-two]");
+  const closeButtons = document.querySelectorAll("[data-close]");
 
   const boxForm = document.querySelector(".box-form");
   const underlineForm = document.querySelector(".underline-form");
 
+  // opens the given form and closes the other; null closes both
   function openForm(form) {
-    if (boxForm) boxForm.style.display = "none";
-    if (underlineForm) underlineForm.style.display = "none";
-
-    if (form) {
-      form.style.display = "block";
-      form.scrollIntoView({ behavior: "smooth", block: "center" });
-    }
+    boxForm?.classList.toggle("is-open", form === boxForm);
+    underlineForm?.classList.toggle("is-open", form === underlineForm);
   }
 
   boxTrigger.forEach((trigger) => {
@@ -32,6 +29,18 @@ export function initForms() {
     }, { signal });
   });
 
-  // removes the listeners, so they are never added twice
-  return () => controller.abort();
+  closeButtons.forEach((button) => {
+    button.addEventListener("click", () => openForm(null), { signal });
+  });
+
+  // close with the Esc key
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") openForm(null);
+  }, { signal });
+
+  // cleanup for useEffect
+  return () => {
+    openForm(null);
+    controller.abort();
+  };
 }
