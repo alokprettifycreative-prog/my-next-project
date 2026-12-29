@@ -8,6 +8,7 @@ import About from "./components/about";
 import Properties from "./components/properties";
 import Contact from "./components/contact";
 import Footer from "./components/footer";
+import ContactForms from "./components/form";
 
 
 export default function Home() {
@@ -27,6 +28,8 @@ export default function Home() {
       <Contact />
 
       <Footer />
+
+      <ContactForms />
 
     </main>
   );

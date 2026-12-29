@@ -121,3 +121,42 @@ export const heroSwiper3Config = {
     prevEl: ".about-prev",
   },
 };
+
+
+//--
+
+document.addEventListener("DOMContentLoaded", function () {
+  const boxTrigger = document.querySelectorAll("[data-center-one]");
+  const underlineTrigger = document.querySelectorAll("[data-center-two]");
+
+  const boxForm = document.querySelector(".box-form");
+  const underlineForm = document.querySelector(".underline-form");
+
+  function openForm(form) {
+    if (boxForm) boxForm.style.display = "none";
+    if (underlineForm) underlineForm.style.display = "none";
+
+    if (form) {
+      form.style.display = "block";
+
+      form.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+      });
+    }
+  }
+
+  boxTrigger.forEach((trigger) => {
+    trigger.addEventListener("click", function (e) {
+      e.preventDefault();
+      openForm(boxForm);
+    });
+  });
+
+  underlineTrigger.forEach((trigger) => {
+    trigger.addEventListener("click", function (e) {
+      e.preventDefault();
+      openForm(underlineForm);
+    });
+  });
+});
